@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ambiente virtual
+venv/
+.env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados
+data/raw/
+data/processed/
+
+# Outputs
+outputs/models/
+outputs/metrics/
+outputs/plots/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# TensorFlowgit init / Keras
+*.h5
+*.keras
